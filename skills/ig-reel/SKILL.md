@@ -127,6 +127,27 @@ Write it separately, every time. It is read before it is heard.
 - **Do not write a script around a trending audio the user cannot use.** If the
   idea needs the user's own voice, say so.
 
+## Trial reels
+
+A trial reel goes only to non-followers, so it lives entirely on
+recommendations. Instagram limits the reach of a trial reel that looks like
+something the account has shared before, and says so in the app. Swapping the
+text, the cover or the audio does not get past that check.
+
+- **Fresh footage only.** Build every trial from clips that have never been
+  posted on the account, in a reel or in the feed. Old clips, a recap cut from
+  earlier posts, and a template filled with archive footage all read as
+  reposts.
+- **A new caption, written from scratch.** No sentences carried over from an
+  earlier post.
+- **No trial copy of a reel that already went to followers.** If the idea
+  deserves a second test, film it again.
+- **A flagged trial stays flagged.** Deleting it and uploading the same edit
+  again does not reset the check.
+- **Ignore volume formulas.** Dozens of trials a day, fixed spacing rules and
+  pass-rate percentages are not confirmed by Instagram. One or two genuinely
+  new trials a week beat a batch of near-copies.
+
 ## Example
 
 ```

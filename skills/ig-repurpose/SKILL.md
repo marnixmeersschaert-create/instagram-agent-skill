@@ -62,6 +62,10 @@ If the source is the user's own video, **use the actual footage**. The clip
 where they said the thing, with the real reaction in it, beats a re-record
 every time. Cut on the sentence, not on the breath.
 
+That holds for posts that go to followers. A trial reel is different: footage
+that has already been posted gets its reach limited, so never plan a trial
+from a cut that has been up before. See "Trial reels" in `/ig-reel`.
+
 Order across the week so the strongest claim goes first, the story lands
 midweek, and the mechanism goes last, when the people who liked the earlier
 ones are watching for it.
