@@ -317,6 +317,7 @@ skills/ig-reel/hooks.json          26 hook formulas: template, example, on-scree
                                    what it is for, how it gets ruined, and a match regex
 skills/ig-reel/hookscore.py        the five-property hook panel
 skills/ig-reel/beats.py            script to timed beat sheet
+skills/ig-reel/filming.md          shot specs, eye-trace, cover crop, filming limits
 skills/ig-caption/caption.py       the truncation preview and the caption linter
 skills/ig-human/slop.json          the lexicon: 154 terms, 18 invisible classes, 16 tells
 skills/ig-human/humanize.py        the three cleaning passes
@@ -324,6 +325,7 @@ skills/ig-human/detect.py          the five-check panel
 skills/ig-viral/swipe.py           outlier ranking and formula classification
 skills/ig-profile/rubric.json      the 100-point profile score
 templates/voice.md                 your voice profile. Fill this in first.
+CLAUDE.md                          working rules and this fork's account settings
 ```
 
 ## Credit

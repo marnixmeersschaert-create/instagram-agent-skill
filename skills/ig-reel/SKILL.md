@@ -36,7 +36,10 @@ python3 beats.py script.txt --target 30     # timed beat sheet before you shoot
 3. If the idea is thin, do not pad it. Ask one batched question: what happened,
    to whom, and what did it cost or return. A Reel needs one specific true
    thing. Get it before writing.
-4. If `~/.claude/instagram/swipe.md` exists, read it. `/ig-viral` writes that
+4. Before writing any shot list, framing note or edit instruction, read
+   `filming.md` in this folder: shot specs, eye-trace, cover crop, filming
+   limits and the check before posting.
+5. If `~/.claude/instagram/swipe.md` exists, read it. `/ig-viral` writes that
    file, and it is the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
 
@@ -109,6 +112,8 @@ Write it separately, every time. It is read before it is heard.
   strip.
 - **Never put the hook where the caption sits.** That is the bottom of the
   frame and it is covered.
+- **Covers live in the centre 3:4.** The profile grid and Explore crop every
+  reel to y 240 to 1680. The face and the cover text go inside that band.
 - **Burn in captions for the body.** Most people watch muted first.
 
 ## Rules that make the difference
@@ -120,10 +125,12 @@ Write it separately, every time. It is read before it is heard.
   The video starts at the sentence you would normally reach at second six.
 - **Change the frame every beat.** A static shot for 8 seconds is where people
   leave, and `beats.py` will flag it.
-- **One ask at the end.** Comment a keyword, save it, or follow. One.
+- **One ask at the end.** Comment a keyword, save it, or follow. One. Skip
+  the keyword ask if voice.md or CLAUDE.md rules it out.
 - **Never fabricate.** No invented metrics, clients, revenue or outcomes under
   the user's name, even as a placeholder. If a number is needed and unknown,
-  leave `{{your number}}` in the script and flag it.
+  leave `{{your number}}` in the script and flag it. The same goes for
+  footage: no line may promise a shot that was never filmed.
 - **Do not write a script around a trending audio the user cannot use.** If the
   idea needs the user's own voice, say so.
 

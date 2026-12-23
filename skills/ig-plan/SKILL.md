@@ -29,10 +29,11 @@ If they do not exist, ask for four things and write them down:
 
 ## What to post
 
-Four to five posts a week, and at least three of them Reels. Reels are the only
-format on Instagram that reliably reaches people who do not follow the account.
-Carousels go deep with the people who already do. Stories are daily and are
-planned separately.
+By default, four to five posts a week, at least three of them Reels. A
+cadence set in voice.md or the repo's CLAUDE.md overrides this: two good Reels
+beat five rushed ones. Reels are the only format on Instagram that reliably
+reaches people who do not follow the account. Carousels go deep with the
+people who already do. Stories are daily and are planned separately.
 
 Mix across the week, never two of the same type back to back:
 
@@ -62,9 +63,10 @@ their hooks work, they are polishing the wrong thing, and you should say so.
 
 Anchor times to the audience's timezone, not the user's, if those differ.
 
-## The engagement round, which is not optional
+## The engagement round
 
-20 minutes a day, before posting, not after. Build a list of 10:
+By default, 20 minutes a day, before posting, not after. Shorten it when
+voice.md says time is tight. Build a list of 10:
 
 - **5 reach** - accounts with an audience the user wants, where a good comment
   gets seen. Comment early, before the thread is 200 deep.
@@ -95,6 +97,25 @@ ENGAGE  (5 reach / 3 peers / 2 buyers)
 Say "write Tuesday" and I will draft it.
 ```
 
-Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
-it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
-it.
+## Day cards
+
+For a user who films around a job or a family, turn the week into one card per
+day.
+
+- **The header:** the day's anchor (training, shift, event), then the homework
+  time as filming plus editing.
+- **Numbered steps** in the order the user's day actually runs. Say "nothing to
+  film" when that is the answer.
+- **Every shot starts with its spec:** device, setting, orientation. See
+  `ig-reel/filming.md`.
+- **Each shot says what it is for** (which reel, the recap, the bank), and the
+  card says what to send back.
+- **Open every reply with today's card**, or tomorrow's once today is done. If
+  a card changes, resend the whole card with a one-line "Changed:". If it was
+  just sent unchanged, one line says so.
+- **If tomorrow's first shot comes before the user will message you,** put its
+  full spec in today's card.
+
+Write the plan and the cards to `~/.claude/instagram/plan.md` so the other
+skills can read them. Nothing is scheduled or posted anywhere. This is a plan
+and the user runs it.

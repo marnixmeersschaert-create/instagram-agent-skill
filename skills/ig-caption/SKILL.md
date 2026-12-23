@@ -83,6 +83,11 @@ python3 caption.py draft.txt --keywords "client proposals,agency pricing"
 
 ## Rules
 
+- **Only claim what was filmed.** Check every line against the footage. "Follow
+  the build-up" needs build-up footage. A caption that promises more than the
+  video shows reads as bait.
+- **The user's caption rules win.** If voice.md sets a language, bans a closing
+  question or caps hashtags lower, follow it.
 - **No link in the caption.** Captions are not clickable. A URL in the body is
   dead text that says "I do not use this platform". Bio or DM.
 - **One ask.** Two asks is the same as none. `caption.py` counts them.
