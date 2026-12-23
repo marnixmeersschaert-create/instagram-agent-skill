@@ -60,6 +60,21 @@ never invent one, so if this section is empty, every draft comes back with
 -
 -
 
+## Caption rules
+
+- **Language:**
+- **Closing question allowed:** (yes / no)
+- **Hashtags:** (0 to 5)
+- **Words I never use for my goal or brand:**
+
+## Filming
+
+- **My devices:** (phone and camera app, other cameras, desktop editor)
+- **Where I never film:** (work, gym, pool...)
+- **Who never appears:** (kids, colleagues, bystanders)
+- **Time per day for filming and editing:**
+- **Posts per week:**
+
 ## The ask
 
 - **My keyword CTA, if I use one:** (one word, sayable, no spaces)
