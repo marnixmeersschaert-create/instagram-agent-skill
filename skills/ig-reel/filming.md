@@ -7,7 +7,7 @@ Read this before writing a shot list, a day card or edit notes.
 Device, setting and orientation come first, then the instruction:
 
 ```
-iPhone, Camera app, Video, front camera 1x, 4K 25 fps, vertical.
+iPhone, Camera app, Video, front camera 1x, 4K 30 fps, vertical.
 In the driveway, engine off, eyes just above the middle. Two takes: "..."
 ```
 
@@ -18,9 +18,9 @@ In the driveway, engine off, eyes just above the middle. Two takes: "..."
   someone is going to grade it.
 - **Camera without stabilisation in the body:** tripod only. Wides, talking
   heads with the flip screen, slow motion. Nothing handheld or moving.
-- **One frame rate per edit**, across every camera. In 50 Hz countries
-  (Europe), shoot 25 fps with a 1/50 shutter on manual cameras, so indoor
-  lights do not flicker.
+- **One frame rate per edit**, across every camera, and never under 30 fps:
+  that is Instagram's own minimum. In 50 Hz countries (Europe), keep the shutter
+  at 1/50 or 1/100 on manual cameras, so indoor lights do not flicker.
 - **Horizontal 4K covers both formats.** A 9:16 crop of a 3840x2160 frame is
   1215x2160, enough for a 1080x1920 reel. Keep the subject centred.
 
@@ -73,6 +73,13 @@ These are defaults. `voice.md` can tighten them.
 
 ## Before posting
 
+- **Instagram's own best practices** (from the app, December 2026):
+  - Something funny, recognisable or unexpected in the first 3 seconds.
+  - Well lit, at least 720p and 30 fps, under 3 minutes.
+  - No watermark from another app, no copy of an earlier post.
+  - Nothing misleading, and no pushing for likes, shares or comments.
+  - About a day or an event: post it on that day.
+  - Answer or like comments within a few days.
 - Check every caption line and every on-screen text against the footage that
   exists. Never promise footage that was not filmed.
 - **Scroll test:** watch it once on the phone as a stranger would, and cut

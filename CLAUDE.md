@@ -22,6 +22,10 @@ These override the pack defaults until voice.md says otherwise.
 - Captions in English, plain prose, no closing question, up to five hashtags.
   An ask in the middle of the caption is fine.
 - No "comment a keyword and I'll DM you" offers.
+- At most one caption in three asks to send, share or save. No "tag someone", no
+  voting or guessing for a prize. No ask at all is fine, whatever `caption.py`
+  says.
+- Film and export at 30 fps or more.
 
 ## Where things are
 

@@ -141,6 +141,8 @@ recommendations. Instagram limits the reach of a trial reel that looks like
 something the account has shared before, and says so in the app. Swapping the
 text, the cover or the audio does not get past that check.
 
+- **It stands on its own.** Non-followers have seen nothing else, so the whole
+  story is in this one reel, in words a stranger understands.
 - **Fresh footage only.** Build every trial from clips that have never been
   posted on the account, in a reel or in the feed. Old clips, a recap cut from
   earlier posts, and a template filled with archive footage all read as
@@ -149,6 +151,8 @@ text, the cover or the audio does not get past that check.
   earlier post.
 - **No trial copy of a reel that already went to followers.** If the idea
   deserves a second test, film it again.
+- **Judge it against other trials,** or against the non-follower views of normal
+  reels. Not against what followers do.
 - **A flagged trial stays flagged.** Deleting it and uploading the same edit
   again does not reset the check.
 - **Ignore volume formulas.** Dozens of trials a day, fixed spacing rules and
